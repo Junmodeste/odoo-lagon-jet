@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+    <meta charset="utf-8" /><meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    />
+    <title>Lagon Jet</title>
+    <link rel="stylesheet" href="race.css?v=41" />
+    <body>
+        <header>
+            <b><i>///</i> LAGON JET</b>
+            <div>
+                <select
+                    id="music"
+                    title="Musique de fond"
+                    aria-label="Musique de fond"
+                >
+                    <option value="himra">♫ DJOROBITÉ</option>
+                    <option value="motor">Moteur seul</option>
+                    <option value="file">Fichier local…</option>
+                </select>
+                <button id="audio" aria-pressed="false">Son · OFF</button>
+                <button id="pause" hidden>Pause</button>
+                <button id="full" aria-label="Plein écran">⛶</button>
+            </div>
+        </header>
+        <aside id="song" hidden></aside>
+        <input hidden type="file" id="file" accept="audio/*,video/mp4" /><audio
+            id="trackAudio"
+            loop
+        ></audio>
+        <main id="menu">
+            <small id="location"
+                >01 &nbsp; / &nbsp; ASSINIE &nbsp; • &nbsp; CÔTE D’IVOIRE</small
+            >
+            <h1 id="title">LAGON<br /><i>JET</i></h1>
+            <p id="info">
+                Passe entre les bouées. Chaque porte manquée ajoute 3 secondes.
+            </p>
+            <div id="results" hidden></div>
+            <div id="modes">
+                <button class="selected">Course · 3 bots</button>
+                <button>Contre-la-montre</button>
+            </div>
+            <div id="courses">
+                <button class="selected">Lagune · 900 m</button>
+                <button>Pro · 1 500 m</button>
+            </div>
+            <p id="best"></p>
+            <button id="go">Prendre le départ &nbsp; ↗</button>
+            <button id="reset" hidden>Recommencer</button>
+            <button hidden id="home">Retour au menu</button>
+            <footer>
+                ↑ Z &nbsp; Accélérer &nbsp; · &nbsp; ← → Q D &nbsp; Virer &nbsp;
+                · &nbsp; ↓ S &nbsp; Freiner &nbsp; · &nbsp; P &nbsp; Pause
+            </footer>
+        </main>
+        <section id="hud" hidden>
+            <div id="rank"></div>
+            <div id="timer"></div>
+            <div id="next"></div>
+            <div id="speed"></div>
+            <div id="track"><div></div></div>
+            <div id="touch">
+                <div>
+                    <button data-key="ArrowLeft">◀</button
+                    ><button data-key="ArrowRight">▶</button>
+                </div>
+                <div>
+                    <button data-key="ArrowDown">−</button
+                    ><button data-key="ArrowUp">+</button>
+                </div>
+            </div>
+        </section>
+        <strong id="notice"></strong>
+        <script type="module" src="race.js?v=41"></script>
+    </body>
+</html>

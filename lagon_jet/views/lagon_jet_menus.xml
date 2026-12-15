@@ -1,0 +1,9 @@
+<odoo>
+    <record id="lagon_jet_action" model="ir.actions.client">
+        <field name="name">Lagon Jet</field>
+        <field name="tag">lagon_jet.race</field>
+        <field name="path">lagon-jet</field>
+    </record>
+    <menuitem id="lagon_jet_menu" name="Lagon Jet" action="lagon_jet_action"
+              web_icon="lagon_jet,static/description/icon.png" groups="base.group_user"/>
+</odoo>

@@ -1,0 +1,9 @@
+<templates xml:space="preserve">
+    <t t-name="lagon_jet.LagonJet">
+        <iframe title="Lagon Jet" class="o_action w-100 h-100 border-0"
+                allow="fullscreen; autoplay; encrypted-media; picture-in-picture" src="/lagon_jet/static/game/index.html?v=41"/>
+    </t>
+</templates>
+
+
+
